@@ -1,0 +1,6 @@
+{
+  "name": "MEJ Materials",
+  "description": "MEJ Materials (#لو_عايز_عده_كلم_ولاد_الحتة) - Materials and equipment management system for MEJ teams, chefs, and materials responsables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
